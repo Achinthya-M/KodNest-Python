@@ -66,3 +66,34 @@ Programming helps me: to solve the problem statement step by step.
 Python helps me: to write the logic of the problem statement syntactically.
 
 Syntax tells me: to write the problem statement in a syntactical order.
+
+
+# Why Programming Languages Exist
+
+## Why Does a Computer Need Instructions?
+
+Computers need instructions because it can understand only machine level language thats 0s and 1s when the instruction is given it is converted into machine level language and it is executed.
+
+## Why Can We Not Build Applications Using Normal Human Language?
+
+Since computers can understand only machine level language the instructions which is given in human language is converted to 0s and 1s and then executed.
+
+## What Problem Do Programming Languages Solve?
+
+Programming languages solve the problem of writing the instructions in 0s and 1s it will convert the instructions to 0s and 1s but the programming language is similar to english language with some format which is it follows some syntax.
+
+## Why Is Machine Language Difficult for Humans?
+
+Machine language is written in 0s and 1s which humans can't understand and read.
+
+## How Does Python Help?
+
+Python helps to write the instructions in english like language which is then converted to 0s and 1s and then executed .
+
+## My Final Understanding
+
+A programming language acts as a bridge between: humans and computers
+
+Python allows a developer to: write the instructions in simple english like words
+
+A computer follows: instructions given in the form of 0s and 1s.
